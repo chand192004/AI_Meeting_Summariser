@@ -1,0 +1,15 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+python-multipart==0.0.6
+sqlalchemy==2.0.23
+pydantic==2.5.0
+python-dotenv==1.0.0
+sentence-transformers==2.2.2
+numpy==1.24.3
+langchain-core>=0.1.5
+langchain-huggingface>=0.0.1
+transformers==4.36.0
+torch==2.1.0
+whisperx==3.8.2
+pandas==2.1.3
+aiofiles==23.2.1

@@ -1,0 +1,8 @@
+whisperx
+pandas
+transformers
+torch
+python-dotenv
+langchain-core
+langchain-huggingface
+# ffmpeg also required for audio processing, but it should be installed separately on the system not via pip. 
